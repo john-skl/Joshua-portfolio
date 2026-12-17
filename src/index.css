@@ -110,7 +110,6 @@ header p{
 .contacts{
   position: absolute;
   display: flex;
-  align-items: center;
   justify-content: center;
   top: 0;
   right: 0;
@@ -146,6 +145,8 @@ a img{
   align-items: center;
   justify-content: center;
   width: 70vw;
+  margin-top: 130px;
+  height: fit-content;
   max-width: 500px;
   border: 1px solid #ad660a;
   padding: 1rem;

@@ -5,6 +5,7 @@ import Contact from './contacts.jsx'
 
 function Dashboard() {
     const [contact, setContact] = useState(false)
+    const [projects, setProjects] = useState(false)
   return (
     <div className="dashboard">
         <header>
@@ -16,9 +17,10 @@ function Dashboard() {
             </div>
         </header>
         <div className="buttons">
-            <button>View Projects</button>
+            <button onClick={() => setProjects(true)}>View Projects</button>
             <button onClick={() => setContact(true)}>Contact Me</button>
         </div>
+        <Projects show={projects} onClose={() => setProjects(false)}/>
         <Contact show={contact} onClose={() => setContact(false)} />
         <p>I'm a passionate frontend developer and cybersecurity specialist with experience in creating secure and efficient web applications.</p>
         <p>I'm also very good at Kali and networking.</p>

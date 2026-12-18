@@ -43,12 +43,12 @@ function About( { show, onClose } ) {
                     <tr>
                         <td>2019 - 2022</td>
                         <td>Kyome Boys' secondary school</td>
-                        <td>Kenya Certificate of Secondary Education</td>
+                        <td>Kenya Certificate of Secondary Education(KCSE)</td>
                     </tr>
                     <tr>
                         <td>2011 - 2018</td>
                         <td>Rodham & Mitchell primary school</td>
-                        <td>Kenya Certificate of Primary Education</td>
+                        <td>Kenya Certificate of Primary Education(KCPE)</td>
                     </tr>
                 </tbody>
             </table>

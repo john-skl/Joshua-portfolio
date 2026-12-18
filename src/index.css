@@ -255,12 +255,12 @@ h2{
 .about-content{
   position: absolute;
   top: 0;
-  background-color: #383636;
+  background-color: #222121;
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 90vw;
-  height: 100%;
+  width: 100vw;
+  min-height: 100vh;
   padding: 1rem;
 }
 .about-content h2{
@@ -279,6 +279,8 @@ h2{
 .about-details p{
   margin: 0;
   padding: 0.5rem 0;
+  text-align: left;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 .about-details p a{
   color: #5999b3;

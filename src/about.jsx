@@ -19,6 +19,37 @@ function About( { show, onClose } ) {
             <h3>PERSONAL PROFILE</h3>
             <p>I am a dedicated and enthusiastic developer with a strong foundation in JavaScript, React, and Node.js. I have a passion for creating efficient and scalable web applications.</p>
             <p>I have strong communication, teamwork, and problem-solving skills. Eager to apply my knowledge and abilities while gaining professional experience and contributing positively to the organization's goals.</p>
+
+            <h3>CAREER OBJECTIVE</h3>
+            <p>To secure an opportunity where I can utilize my skills, knowledge, and abilities, gain practical experience, and contribute to the success of the organization.</p>
+
+            <h3>EDUCATION BACKGROUND</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th>Institution</th>
+                        <th>Qualification</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2023 - present</td>
+                        <td>Chuka University</td>
+                        <td>Bsc in Computer Science</td>
+                    </tr>
+                    <tr>
+                        <td>2019 - 2022</td>
+                        <td>Kyome Boys' secondary school</td>
+                        <td>Kenya Certificate of Secondary Education</td>
+                    </tr>
+                    <tr>
+                        <td>2009 - 2018</td>
+                        <td>Rodham & Mitchell primary school</td>
+                        <td>Kenya Certificate of Primary Education</td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
 
     </div>

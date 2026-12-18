@@ -225,13 +225,14 @@ h2{
 }
 .projects-content ul li{
   list-style: none;
-  border: 1px solid #8b8c8d;
+  border: none;
   border-radius: 15px 0px 15px 0px;
-  width: 250px;
-  height: 270px;
+  width: 270px;
+  height: 283px;
   overflow: hidden;
   padding: 0rem;
   transition: transform 0.4s ease-in-out ;
+  background-color: #867c69;
 }
 .projects-content ul li a{
   text-decoration: none;
@@ -254,9 +255,10 @@ h2{
   margin: 0;
   position: absolute;
   height: 50px;
-  width: 250px;
+  width: 270px;
   background-color: #867c69;
   color: white;
+  padding-bottom: 0.5rem;
 }
 .about-content{
   position: fixed;

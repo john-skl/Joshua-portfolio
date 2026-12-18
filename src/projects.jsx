@@ -19,7 +19,7 @@ function Projects({ show, onClose }) {
           <li>
             <a target="_blank" href="https://boutique-ruddy-one.vercel.app">
               <img src="/Boutique.png" alt="Project 2"></img>
-              <p id="label">A Boutique with admin page to manage public page</p>
+              <p id="label">A Boutique website with admin page to manage public page</p>
             </a>
           </li>
           <li>

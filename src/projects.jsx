@@ -11,23 +11,33 @@ function Projects({ show, onClose }) {
         <p>Here are some of my projects:</p>
         <ul>
           <li>
-            <a href="">
-              <img src="/github-logo.png" alt="Project 1"></img>
+            <a target="_blank" href="">
+              <img src="/Dekut.png" alt="Project 1"></img>
+              <p id="label">Dedan Kimathi University Student portal</p>
             </a>
           </li>
           <li>
-            <a href="">
-              <img></img>
+            <a target="_blank" href="">
+              <img src="/Boutique.png" alt="Project 2"></img>
+              <p id="label">A Boutique with admin page to manage public page</p>
             </a>
           </li>
           <li>
-            <a href="">
-              <img></img>
+            <a target="_blank" href="https://gaming-platform-omega.vercel.app">
+              <img src="/gaming.png"></img>
+              <p id="label">A gaming website</p>
             </a>
           </li>
           <li>
-            <a href="">
-              <img></img>
+            <a target="_blank" href="https://doggo-alpha.vercel.app">
+              <img src="/Doggo.png" alt="Project 4"></img>
+              <p id="label">A Generative AI Application</p>
+            </a>
+          </li>
+          <li>
+            <a target="_blank" href="">
+              <img src="/saloon.png" alt="Project 5"></img>
+              <p id="label">A Beauty website</p>
             </a>
           </li>
         </ul>

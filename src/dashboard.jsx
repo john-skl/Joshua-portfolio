@@ -25,7 +25,7 @@ function Dashboard() {
         <p>I'm a passionate frontend developer and cybersecurity specialist with experience in creating secure and efficient web applications.</p>
         <p>I'm also very good at Kali and networking.</p>
         <div className="skills">
-            <h2>Skills</h2>
+            <h2>Skills:</h2>
             <ul>
                 <li>Frontend Development</li>
                 <li>Cybersecurity</li>

@@ -168,6 +168,11 @@ a img{
   list-style: none;
   margin: 0.5rem 0;
 }
+h2{
+  margin: 0;
+  color: #59b359;
+  font-family: tahoma, Geneva, Verdana, sans-serif;
+}
 .languages ul{
   display: flex;
   flex-direction: row;
@@ -208,24 +213,40 @@ a img{
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: 2rem;
 }
 .projects-content ul li{
   list-style: none;
   border: 1px solid #8b8c8d;
-  border-radius: 15px 4px 15px;
-  width: 300px;
-  height: 200px;
+  border-radius: 15px 0px 15px 0px;
+  width: 250px;
+  height: 270px;
   overflow: hidden;
   padding: 0rem;
   transition: transform 0.4s ease-in-out ;
 }
+.projects-content ul li a{
+  text-decoration: none;
+  color: white;
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+}
 .projects-content ul li:hover{
   transform: translateY(-5px);
+  box-shadow: 0px 11px 18px lab(86.57% 1.03 0.35 / 0.4);
 }
 .projects-content ul li img{
   width: 100%;
-  height: 100%;
+  height: 220px;
   margin: 0;
-  border-radius: 15px 4px 15px;
+  border-radius: 15px 0px 0px 0px;
+}
+.projects-content ul li p{
+  margin: 0;
+  position: absolute;
+  height: 50px;
+  width: 250px;
+  background-color: #867c69;
+  color: white;
 }

@@ -9,7 +9,9 @@ function About( { show, onClose } ) {
         <button className="close-button" onClick={onClose}>↩ &nbsp;Back to dashboard</button>
         <h2>About Me</h2>
         <p>Hello! I'm a passionate developer with experience in creating web applications.</p>
+        <button onClick={() => window.print()}>Save CV as PDF</button>
         <div className="about-details">
+            <h1>CURRICULUM VITAE</h1>
             <h3>PERSONAL DETAILS</h3>
             <p>Name: Joshua Malombe Ngoso</p>
             <p>Email: <a target="_blank" href="mailto:joshuangoso8@gmail.com">joshuangoso8@gmail.com</a></p>

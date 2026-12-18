@@ -308,3 +308,43 @@ h2{
   border-collapse: collapse;
   border-spacing: 0;
 }
+/*printing CV as PDF*/
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  #root {
+    width: auto;
+    max-width: none;
+    border: 0;
+  }
+
+  .dashboard > :not(.about-content),
+  .about-content > :not(.about-details) {
+    display: none !important;
+  }
+
+  .about-content {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+    padding: 0;
+    background: white;
+    color: black;
+  }
+
+  .about-details {
+    max-width: none;
+    color: black;
+  }
+}
+/*End of printing CV as PDF*/
+.about-details h1{
+  color: #59b359;
+  text-align: center;
+}

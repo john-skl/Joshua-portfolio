@@ -19,7 +19,7 @@ function About( { show, onClose } ) {
             <p>Location: Nairobi, Kenya</p>
 
             <h3>PERSONAL PROFILE</h3>
-            <p>I am a dedicated and enthusiastic developer with a strong foundation in JavaScript, React, and Node.js. I have a passion for creating efficient and scalable web applications.</p>
+            <p>I am a dedicated and enthusiastic developer with a strong foundation in JavaScript, React, PHP, HTML and Node.js. I have a passion for creating efficient and scalable web applications.</p>
             <p>I have strong communication, teamwork, and problem-solving skills. Eager to apply my knowledge and abilities while gaining professional experience and contributing positively to the organization's goals.</p>
 
             <h3>CAREER OBJECTIVE</h3>

@@ -151,6 +151,9 @@ a img{
   border: 1px solid #ad660a;
   padding: 1rem;
 }
+.contacts-content h1{
+  color: #59b359;
+}
 .contacts-content ul{
   margin: 0;
 }
@@ -208,6 +211,9 @@ h2{
   margin-top: 70px;
   height: fit-content;
   padding: 1rem;
+}
+.projects-content h1{
+  color: #59b359;
 }
 .projects-content ul{
   display: flex;
@@ -301,8 +307,9 @@ h2{
 .about-details th, .about-details td{
   text-align: left;
   padding-right: 1rem;
-  border: 1px solid #e7ebf0;
+  border: 1px solid #505052;
   margin: 0;
+  padding: 0.5rem;
 }
 .about-details table{
   border-collapse: collapse;
@@ -354,5 +361,5 @@ h2{
 }
 #skill{
   margin-bottom: 1px;
-  margin-top: 35px;
+  margin-top: 45px;
 }

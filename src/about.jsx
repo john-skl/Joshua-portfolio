@@ -56,7 +56,7 @@ function About( { show, onClose } ) {
             <h3>WORK EXPERIENCE</h3>
             <p>I have no formal work experience yet, but I am actively seeking opportunities to apply my skills and knowledge in a professional setting.</p>
 
-            <h3>SKILLS</h3>
+            <h3 id="skill">SKILLS</h3>
             <ul>
                 <li>Communication skills</li>
                 <li>Team work and collaboration</li>

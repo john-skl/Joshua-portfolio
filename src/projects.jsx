@@ -11,13 +11,13 @@ function Projects({ show, onClose }) {
         <p>Here are some of my projects:</p>
         <ul>
           <li>
-            <a target="_blank" href="">
+            <a target="_blank" href="https://dekut-portal.vercel.app">
               <img src="/Dekut.png" alt="Project 1"></img>
               <p id="label">Dedan Kimathi University Student portal</p>
             </a>
           </li>
           <li>
-            <a target="_blank" href="">
+            <a target="_blank" href="https://boutique-ruddy-one.vercel.app">
               <img src="/Boutique.png" alt="Project 2"></img>
               <p id="label">A Boutique with admin page to manage public page</p>
             </a>
@@ -35,7 +35,7 @@ function Projects({ show, onClose }) {
             </a>
           </li>
           <li>
-            <a target="_blank" href="">
+            <a target="_blank" href="https://ann-web-three.vercel.app">
               <img src="/saloon.png" alt="Project 5"></img>
               <p id="label">A Beauty website</p>
             </a>

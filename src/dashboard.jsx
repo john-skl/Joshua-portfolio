@@ -2,10 +2,12 @@
 import { useState } from 'react'
 import Projects from './projects.jsx'
 import Contact from './contacts.jsx'
+import About from './about.jsx'
 
 function Dashboard() {
     const [contact, setContact] = useState(false)
     const [projects, setProjects] = useState(false)
+    const [about, setAbout] = useState(false)
   return (
     <div className="dashboard">
         <header>
@@ -19,9 +21,11 @@ function Dashboard() {
         <div className="buttons">
             <button onClick={() => setProjects(true)}>View Projects</button>
             <button onClick={() => setContact(true)}>Contact Me</button>
+            <button onClick={() => setAbout(true)}>About Me</button>
         </div>
         <Projects show={projects} onClose={() => setProjects(false)}/>
         <Contact show={contact} onClose={() => setContact(false)} />
+        <About show={about} onClose={() => setAbout(false)} />
         <p>I'm a passionate frontend developer and cybersecurity specialist with experience in creating secure and efficient web applications.</p>
         <p>I'm also very good at Kali and networking.</p>
         <div className="skills">

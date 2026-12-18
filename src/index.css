@@ -347,4 +347,6 @@ h2{
 .about-details h1{
   color: #59b359;
   text-align: center;
+  align-self: center;
+  margin: 2rem 0;
 }

@@ -44,12 +44,41 @@ function About( { show, onClose } ) {
                         <td>Kenya Certificate of Secondary Education</td>
                     </tr>
                     <tr>
-                        <td>2009 - 2018</td>
+                        <td>2011 - 2018</td>
                         <td>Rodham & Mitchell primary school</td>
                         <td>Kenya Certificate of Primary Education</td>
                     </tr>
                 </tbody>
             </table>
+
+            <h3>WORK EXPERIENCE</h3>
+            <p>I have no formal work experience yet, but I am actively seeking opportunities to apply my skills and knowledge in a professional setting.</p>
+
+            <h3>SKILLS</h3>
+            <ul>
+                <li>Communication skills</li>
+                <li>Team work and collaboration</li>
+                <li>Problem-solving abilities</li>
+                <li>Time management</li>
+                <li>Adaptability</li>
+                <li>Computer literacy</li>
+            </ul>
+
+            <h3>HOBBIES</h3>
+            <ul>
+                <li>Coding</li>
+                <li>Playing video games</li>
+                <li>Adventuring</li>
+            </ul>
+
+            <h3>LANGUAGES</h3>
+            <ul>
+                <li>English</li>
+                <li>Swahili</li>
+            </ul>
+
+            <h3>REFEREES</h3>
+            <p>Available upon request.</p>
         </div>
 
     </div>
